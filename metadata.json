@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Inventory AI",
+  "description": "A professional, AI-powered Inventory Management Portal featuring real-time dashboards, EOQ calculation, stock tracking, and Gemini-powered business insights.",
+  "requestFramePermissions": []
+}
